@@ -1,6 +1,7 @@
 pluginManagement {
     repositories {
         gradlePluginPortal()
+        mavenCentral()
         maven {
             name = 'MinecraftForge'
             url = 'https://maven.minecraftforge.net/'
@@ -8,6 +9,18 @@ pluginManagement {
     }
 }
 
+// El bloque plugins DEBE ir aquí, en segundo lugar:
 plugins {
     id 'org.gradle.toolchains.foojay-resolver-convention' version '0.7.0'
+}
+
+// Y la resolución de dependencias va después:
+dependencyResolutionManagement {
+    repositories {
+        maven {
+            name = 'MinecraftForge'
+            url = 'https://maven.minecraftforge.net/'
+        }
+        mavenCentral()
+    }
 }

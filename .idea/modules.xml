@@ -3,6 +3,7 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/.idea/Mineshoku.iml" filepath="$PROJECT_DIR$/.idea/Mineshoku.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/forge-1.21.1-52.1.0-mdk.iml" filepath="$PROJECT_DIR$/.idea/modules/forge-1.21.1-52.1.0-mdk.iml" />
     </modules>
   </component>
 </project>

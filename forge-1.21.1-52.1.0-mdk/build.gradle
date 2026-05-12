@@ -109,6 +109,7 @@ minecraft {
 sourceSets.main.resources { srcDir 'src/generated/resources' }
 
 repositories {
+    mavenCentral()
     // Put repositories for dependencies here
     // ForgeGradle automatically adds the Forge maven and Maven Central for you
 
@@ -213,4 +214,11 @@ sourceSets.each {
     def dir = layout.buildDirectory.dir("sourcesSets/$it.name")
     it.output.resourcesDir = dir
     it.java.destinationDirectory = dir
+}
+
+// <--- 2. AÑADE ESTE BLOQUE AL FINAL DEL ARCHIVO --->
+allprojects {
+    repositories {
+        mavenCentral()
+    }
 }
